@@ -1,17 +1,13 @@
 "use client";
 
-import { useState } from "react";
+import { PropsWithChildren, useState } from "react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { Menu, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 import ThemeToggle from "./theme-toggle";
 import LanguageToggle from "./language-toggle";
 
-interface SiteLayoutProps {
-  children: React.ReactNode;
-}
-
-export default function SiteLayout({ children }: SiteLayoutProps) {
+export default function SiteLayout({ children }: PropsWithChildren) {
   const pathname = usePathname();
   const navigationsTranslate = useTranslations("Navigations");
   const footerTranslate = useTranslations("Footer");
