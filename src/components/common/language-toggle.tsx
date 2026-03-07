@@ -16,6 +16,13 @@ export default function LanguageToggle() {
   const pathname = usePathname();
   const currentLocale = useLocale();
 
+  const languageDropdownMap = new Map<(typeof locales)[number], string>([
+    ["en", "English"],
+    ["hi", "हिन्दी"],
+    ["bn", "বাংলা"],
+    ["es", "Español"],
+  ]);
+
   const handleLocaleChange = (nextLocale: string) => {
     if (nextLocale === currentLocale) return;
     router.replace(pathname, { locale: nextLocale });
@@ -30,7 +37,7 @@ export default function LanguageToggle() {
       </DropdownMenuTrigger>
 
       <DropdownMenuContent align="end">
-        {locales.map((locale) => {
+        {Array.from(languageDropdownMap.entries()).map(([locale, label]) => {
           const isActive = locale === currentLocale;
 
           return (
@@ -39,7 +46,7 @@ export default function LanguageToggle() {
               onClick={() => handleLocaleChange(locale)}
               className={isActive ? "font-medium text-foreground" : ""}
             >
-              {locale.toUpperCase()}
+              {label}
             </DropdownMenuItem>
           );
         })}

@@ -1,6 +1,6 @@
 import { defineRouting } from "next-intl/routing";
 
-export const locales = ["en", "es"] as const;
+export const locales = ["en", "es", "hi", "bn"] as const;
 
 export type Locale = (typeof locales)[number];
 

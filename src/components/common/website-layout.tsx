@@ -29,7 +29,7 @@ export default function SiteLayout({ children }: PropsWithChildren) {
             className="font-display text-lg font-semibold tracking-tight"
             style={{ fontFamily: "var(--font-display)" }}
           >
-            sustain<span className="text-primary">.</span>
+            TheSustain<span className="text-primary">.</span>
           </Link>
 
           {/* Desktop nav */}
