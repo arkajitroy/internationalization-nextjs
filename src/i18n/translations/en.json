@@ -1,6 +1,93 @@
 {
+  "Navigations": {
+    "home": "Home",
+    "about": "About",
+    "campaign": "Campaign",
+    "contact": "Contact"
+  },
   "HomePage": {
-    "title": "To get started, edit the page.tsx file.",
-    "description": "Looking for a starting point or more instructions? Head over to Templates or the Learning center."
+    "headline": "Live Simply.",
+    "subheadline": "Choose Sustainably.",
+    "intro": "We believe small, intentional changes create lasting impact. This is not about perfection — it's about progress, one conscious choice at a time.",
+    "cta": "Explore the Campaign",
+    "stat1": {
+      "number": "71%",
+      "label": "of global emissions come from just 100 companies"
+    },
+    "stat2": {
+      "number": "8M",
+      "label": "tonnes of plastic enter the ocean every year"
+    },
+    "stat3": {
+      "number": "1°C",
+      "label": "rise already — we're running out of runway"
+    },
+    "manifesto": {
+      "title": "A Manifesto for the Everyday",
+      "p1": "Sustainability isn't a trend. It's not a hashtag. It's the quiet revolution happening in kitchens, closets, and commutes around the world.",
+      "p2": "We're here to amplify that revolution — with clarity, not guilt. With action, not anxiety."
+    }
+  },
+  "AboutPage": {
+    "title": "About This Movement",
+    "p1": "We started with a simple question: what if living sustainably didn't feel like sacrifice?",
+    "p2": "This campaign was born from conversations between designers, scientists, and everyday people who were tired of doom-scrolling and wanted something actionable.",
+    "p3": "We believe in the power of design to communicate urgency without panic, and beauty without waste.",
+    "values": {
+      "title": "Our Values",
+      "value1": {
+        "title": "Transparency",
+        "desc": "Every claim we make is backed by peer-reviewed data. No greenwashing, ever."
+      },
+      "value2": {
+        "title": "Accessibility",
+        "desc": "Sustainable choices shouldn't be a luxury. We design for everyone."
+      },
+      "value3": {
+        "title": "Progress",
+        "desc": "Done is better than perfect. We celebrate every step forward."
+      }
+    }
+  },
+  "CampaignPage": {
+    "title": "The Campaign",
+    "subtitle": "Three pillars. One mission. A better way to live.",
+    "pillar1": {
+      "title": "Reduce",
+      "desc": "Question every purchase. Embrace what you already own. The most sustainable product is the one you didn't buy."
+    },
+    "pillar2": {
+      "title": "Rethink",
+      "desc": "Challenge systems, not just personal habits. Demand better from the brands you support and the leaders you elect."
+    },
+    "pillar3": {
+      "title": "Restore",
+      "desc": "Give back more than you take. Plant, compost, volunteer, repair. Leave every place better than you found it."
+    },
+    "quote": {
+      "text": "\"The greatest threat to our planet is the belief that someone else will save it.\"",
+      "author": "— Robert Swan"
+    },
+    "action": {
+      "title": "Take Action Today",
+      "desc": "Start with one change this week. Carry a reusable bottle. Walk instead of drive. Cook with what's in season. Small acts, compounded, become movements."
+    }
+  },
+  "ContactPage": {
+    "title": "Get in Touch",
+    "subtitle": "Have ideas, feedback, or want to collaborate? We'd love to hear from you.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message",
+    "placeholders": {
+      "name": "Your name",
+      "email": "you@example.com",
+      "message": "Tell us what's on your mind..."
+    }
+  },
+  "Footer": {
+    "tagline": "Designed for the planet. Built with intention.",
+    "rights": "All rights reserved."
   }
 }

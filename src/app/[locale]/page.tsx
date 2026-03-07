@@ -1,23 +1,62 @@
-import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { useCurrencyFormatter } from "@/i18n/hooks/use-currency-formatter";
+import { ArrowRight } from "lucide-react";
+import { Link } from "@/i18n/navigation";
+import { Button } from "@/components/ui/button";
+import SectionWrapper from "@/components/common/section-wrapper";
 
 export default function Home() {
   const translate = useTranslations("HomePage");
-  const { formatCurrency } = useCurrencyFormatter({ currency: "USD" });
+
+  const stats = [
+    { num: translate("stat1.number"), label: translate("stat1.label") },
+    { num: translate("stat2.number"), label: translate("stat2.label") },
+    { num: translate("stat3.number"), label: translate("stat3.label") },
+  ];
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image className="dark:invert" src="/next.svg" alt="Next.js logo" width={100} height={20} priority />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            {translate("title")}
+    <>
+      <SectionWrapper className="py-28 md:py-40">
+        <div className="max-w-3xl">
+          <h1
+            className="text-5xl md:text-7xl lg:text-8xl font-semibold leading-[0.95] tracking-tight text-balance"
+            style={{ fontFamily: "var(--font-display)" }}
+          >
+            {translate("headline")}
+            <br />
+            <span className="text-primary">{translate("subheadline")}</span>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">{translate("description")}</p>
-          <span>{formatCurrency(57900)}</span>
+          <p className="mt-8 text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">{translate("intro")}</p>
+          <Link href={"/campaign"}>
+            <Button variant="default" className="mt-10 gap-2 text-sm tracking-wide">
+              {translate("cta")}
+              <ArrowRight className="h-4 w-4" />
+            </Button>
+          </Link>
         </div>
-      </main>
-    </div>
+      </SectionWrapper>
+
+      <SectionWrapper className="border-t border-b bg-card">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8">
+          {stats.map((stat, i) => (
+            <div key={i} className="text-center md:text-left">
+              <p className="text-5xl md:text-6xl font-bold text-primary" style={{ fontFamily: "var(--font-display)" }}>
+                {stat.num}
+              </p>
+              <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{stat.label}</p>
+            </div>
+          ))}
+        </div>
+      </SectionWrapper>
+
+      <SectionWrapper>
+        <h2 className="text-3xl md:text-4xl font-semibold tracking-tight" style={{ fontFamily: "var(--font-display)" }}>
+          {translate("manifesto.title")}
+        </h2>
+        <div className="mt-8 space-y-6 text-lg text-muted-foreground leading-relaxed max-w-2xl">
+          <p>{translate("manifesto.p1")}</p>
+          <p>{translate("manifesto.p2")}</p>
+        </div>
+      </SectionWrapper>
+    </>
   );
 }

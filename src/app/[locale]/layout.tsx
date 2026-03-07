@@ -39,7 +39,7 @@ export default async function RootLayout({ params, children }: Readonly<RootLayo
   setRequestLocale(locale);
 
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         <AppProvider>{children}</AppProvider>
       </body>

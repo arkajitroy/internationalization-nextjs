@@ -1,6 +1,93 @@
 {
+  "Navigations": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "campaign": "Campaña",
+    "contact": "Contacto"
+  },
   "HomePage": {
-    "title": "Para comenzar, edite el archivo page.tsx.",
-    "description": "¿Buscas un punto de partida o más instrucciones? Visita Plantillas o el Centro de aprendizaje."
+    "headline": "Vive Simple.",
+    "subheadline": "Elige Sostenible.",
+    "intro": "Creemos que los cambios pequeños e intencionales crean un impacto duradero. No se trata de perfección, sino de progreso.",
+    "cta": "Explora la Campaña",
+    "stat1": {
+      "number": "71%",
+      "label": "de las emisiones globales provienen de solo 100 empresas"
+    },
+    "stat2": {
+      "number": "8M",
+      "label": "de toneladas de plástico llegan al océano cada año"
+    },
+    "stat3": {
+      "number": "1°C",
+      "label": "de aumento — nos estamos quedando sin tiempo"
+    },
+    "manifesto": {
+      "title": "Un Manifiesto para lo Cotidiano",
+      "p1": "La sostenibilidad no es una tendencia. No es un hashtag. Es la revolución silenciosa que ocurre en cocinas, armarios y trayectos en todo el mundo.",
+      "p2": "Estamos aquí para amplificar esa revolución — con claridad, no con culpa. Con acción, no con ansiedad."
+    }
+  },
+  "AboutPage": {
+    "title": "Sobre Este Movimiento",
+    "p1": "Empezamos con una pregunta simple: ¿y si vivir sosteniblemente no se sintiera como un sacrificio?",
+    "p2": "Esta campaña nació de conversaciones entre diseñadores, científicos y personas cotidianas cansadas del pesimismo.",
+    "p3": "Creemos en el poder del diseño para comunicar urgencia sin pánico, y belleza sin desperdicio.",
+    "values": {
+      "title": "Nuestros Valores",
+      "value1": {
+        "title": "Transparencia",
+        "desc": "Cada afirmación está respaldada por datos revisados. Sin greenwashing."
+      },
+      "value2": {
+        "title": "Accesibilidad",
+        "desc": "Las opciones sostenibles no deberían ser un lujo. Diseñamos para todos."
+      },
+      "value3": {
+        "title": "Progreso",
+        "desc": "Hecho es mejor que perfecto. Celebramos cada paso adelante."
+      }
+    }
+  },
+  "CampaignPage": {
+    "title": "La Campaña",
+    "subtitle": "Tres pilares. Una misión. Una mejor manera de vivir.",
+    "pillar1": {
+      "title": "Reducir",
+      "desc": "Cuestiona cada compra. Abraza lo que ya tienes. El producto más sostenible es el que no compraste."
+    },
+    "pillar2": {
+      "title": "Repensar",
+      "desc": "Desafía sistemas, no solo hábitos personales. Exige más de las marcas y líderes."
+    },
+    "pillar3": {
+      "title": "Restaurar",
+      "desc": "Devuelve más de lo que tomas. Planta, composta, repara. Deja cada lugar mejor."
+    },
+    "quote": {
+      "text": "\"La mayor amenaza para nuestro planeta es la creencia de que alguien más lo salvará.\"",
+      "author": "— Robert Swan"
+    },
+    "action": {
+      "title": "Actúa Hoy",
+      "desc": "Empieza con un cambio esta semana. Pequeños actos, compuestos, se convierten en movimientos."
+    }
+  },
+  "ContactPage": {
+    "title": "Contáctanos",
+    "subtitle": "¿Ideas, comentarios o quieres colaborar? Nos encantaría saber de ti.",
+    "name": "Nombre",
+    "email": "Correo",
+    "message": "Mensaje",
+    "send": "Enviar Mensaje",
+    "placeholders": {
+      "name": "Tu nombre",
+      "email": "tu@ejemplo.com",
+      "message": "Cuéntanos qué piensas..."
+    }
+  },
+  "Footer": {
+    "tagline": "Diseñado para el planeta. Construido con intención.",
+    "rights": "Todos los derechos reservados."
   }
 }
