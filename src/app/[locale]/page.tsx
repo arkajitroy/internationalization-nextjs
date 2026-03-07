@@ -27,7 +27,7 @@ export default function Home() {
           </h1>
           <p className="mt-8 text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">{translate("intro")}</p>
           <Link href={"/campaign"}>
-            <Button variant="default" className="mt-10 gap-2 text-sm tracking-wide">
+            <Button variant="default" className="mt-10 gap-2 text-sm tracking-wide p-4">
               {translate("cta")}
               <ArrowRight className="h-4 w-4" />
             </Button>

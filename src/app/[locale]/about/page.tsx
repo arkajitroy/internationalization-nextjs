@@ -1,4 +1,3 @@
-import React from "react";
 import { useTranslations } from "next-intl";
 import SectionWrapper from "@/components/common/section-wrapper";
 
