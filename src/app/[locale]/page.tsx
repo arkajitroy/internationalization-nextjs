@@ -1,6 +1,6 @@
-import { useCurrencyFormatter } from "@/i18n/hooks/use-currency-formatter";
-import { useTranslations } from "next-intl";
 import Image from "next/image";
+import { useTranslations } from "next-intl";
+import { useCurrencyFormatter } from "@/i18n/hooks/use-currency-formatter";
 
 export default function Home() {
   const translate = useTranslations("HomePage");

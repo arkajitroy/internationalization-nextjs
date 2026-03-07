@@ -8,7 +8,7 @@ import { routing } from "@/i18n/routing";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 
-import "../globals.css";
+import "../styles.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
