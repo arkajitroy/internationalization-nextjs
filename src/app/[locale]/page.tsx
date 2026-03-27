@@ -3,6 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import SectionWrapper from "@/components/common/section-wrapper";
+import { FeaturedCarousel } from "@/components/home/featured-carousel";
 
 export default function Home() {
   const translate = useTranslations("HomePage");
@@ -46,6 +47,10 @@ export default function Home() {
             </div>
           ))}
         </div>
+      </SectionWrapper>
+
+      <SectionWrapper className="py-16 md:py-24 bg-muted/30">
+        <FeaturedCarousel />
       </SectionWrapper>
 
       <SectionWrapper>
