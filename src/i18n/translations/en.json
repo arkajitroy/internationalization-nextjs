@@ -26,6 +26,16 @@
       "title": "A Manifesto for the Everyday",
       "p1": "Sustainability isn't a trend. It's not a hashtag. It's the quiet revolution happening in kitchens, closets, and commutes around the world.",
       "p2": "We're here to amplify that revolution — with clarity, not guilt. With action, not anxiety."
+    },
+    "carousel": {
+      "title": "Inspiring Change Around The World",
+      "subtitle": "Discover stories of people making a difference every day.",
+      "items": {
+        "collaborate": "Working Together",
+        "technology": "Sustainable Tech",
+        "global": "Global Impact",
+        "innovation": "Forward Thinking"
+      }
     }
   },
   "AboutPage": {

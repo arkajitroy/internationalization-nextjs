@@ -24,8 +24,18 @@
     },
     "manifesto": {
       "title": "Un Manifiesto para lo Cotidiano",
-      "p1": "La sostenibilidad no es una tendencia. No es un hashtag. Es la revolución silenciosa que ocurre en cocinas, armarios y trayectos en todo el mundo.",
-      "p2": "Estamos aquí para amplificar esa revolución — con claridad, no con culpa. Con acción, no con ansiedad."
+      "p1": "La sostenibilidad no es una tendencia. No es un hashtag. Es la revolución silenciosa que ocurre en cocinas, armarios y trayectos diarios en todo el mundo.",
+      "p2": "Estamos aquí para amplificar esa revolución, con claridad, no con culpa. Con acción, no con ansiedad."
+    },
+    "carousel": {
+      "title": "Inspirando el Cambio en Todo el Mundo",
+      "subtitle": "Descubre las historias de personas que marcan la diferencia cada día.",
+      "items": {
+        "collaborate": "Trabajando Juntos",
+        "technology": "Tecnología Sostenible",
+        "global": "Impacto Global",
+        "innovation": "Pensamiento Orientado al Futuro"
+      }
     }
   },
   "AboutPage": {
