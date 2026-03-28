@@ -14,6 +14,8 @@ export default function Home() {
     { num: translate("stat3.number"), label: translate("stat3.label") },
   ];
 
+  console.log("debug-translate-const");
+
   return (
     <>
       <SectionWrapper className="py-28 md:py-40">
